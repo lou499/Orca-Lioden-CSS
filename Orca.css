@@ -109,78 +109,11 @@ h1, h2, h3, h4 {
 }
 
 
-/* ORCA — DARK PROFILE TABLES */
-
-.table {
-  background: rgba(5,25,38,.96) !important;
-  border-color: #28627a !important;
-}
+/* ORCA — DARKER BLUE TABLE LABEL TEXT ONLY */
 
 .top,
 th,
 .bottom,
 .left {
-  background: rgba(7,24,37,.98) !important;
   color: #347F9F !important;
-  border-color: #28566a !important;
-}
-
-td {
-  background: rgba(10,18,27,.96) !important;
-  color: #d9f4ff !important;
-  border-color: #28566a !important;
-}
-
-.inner-table .left {
-  background: rgba(7,24,37,.98) !important;
-}
-
-.inner-table .right {
-  background: rgba(10,18,27,.96) !important;
-  color: #d9f4ff !important;
-}
-
-.right_odd,
-.right_cub {
-  background: rgba(10,18,27,.96) !important;
-  color: #d9f4ff !important;
-}
-
-
-/* ORCA — DARK PROFILE CARDS */
-
-.cave-grid,
-.mound-grid {
-  background: rgba(5,25,38,.96) !important;
-  color: #d9f4ff !important;
-  border: 1px solid #28627a !important;
-}
-
-.feature,
-div.left {
-  background: rgba(5,25,38,.96) !important;
-  color: #d9f4ff !important;
-  border-color: #28627a !important;
-}
-
-
-/* ORCA — DARK PANELS */
-
-.panel,
-.panel-default,
-.feature {
-  background: rgba(7,18,27,.94) !important;
-  color: #d9f4ff !important;
-  border-color: #28566a !important;
-}
-
-.panel-heading {
-  background: rgba(7,24,37,.98) !important;
-  color: #347F9F !important;
-  border-color: #28566a !important;
-}
-
-.panel-body {
-  background: rgba(7,18,27,.94) !important;
-  color: #d9f4ff !important;
 }
