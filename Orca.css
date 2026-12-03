@@ -106,3 +106,42 @@ h1, h2, h3, h4 {
   color: #d9f4ff !important;
   border-color: #28566a !important;
 }
+/* ORCA — RESTORE DARK PROFILE SECTIONS */
+
+.table {
+  background: rgba(5,25,38,.96) !important;
+  border-color: #28627a !important;
+}
+
+.top,
+.bottom,
+th,
+.table .left {
+  background: rgba(5,25,38,.96) !important;
+  color: #9eeaff !important;
+}
+
+.inner-table .left {
+  background: rgba(7,24,37,.98) !important;
+  color: #9eeaff !important;
+}
+
+.inner-table .right {
+  background: rgba(10,18,27,.96) !important;
+  color: #d9f4ff !important;
+}
+
+.right_odd,
+.right_cub {
+  background: rgba(10,18,27,.96) !important;
+  color: #d9f4ff !important;
+}
+
+.cave-grid,
+.mound-grid,
+.feature,
+div.left {
+  background: rgba(5,25,38,.96) !important;
+  color: #d9f4ff !important;
+  border-color: #28627a !important;
+}
