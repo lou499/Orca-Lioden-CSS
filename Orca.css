@@ -20,14 +20,13 @@ body:before {
   z-index: -1;
 }
 
-a,
-a:visited {
-  color: #48A9CC !important;
+a {
+  color: #28749A !important;
 }
 
 a:hover {
-  color: #a8e8ff !important;
-  text-shadow: 0 0 8px rgba(72,169,204,.45);
+  color: #ffffff !important;
+  text-shadow: 0 0 8px rgba(115,217,255,.7);
 }
 
 #main,
@@ -65,17 +64,10 @@ div.container.main,
 }
 
 h1, h2, h3, h4 {
-  color: #62BAD5 !important;
+  color: #347F9F !important;
   font-family: "Times New Roman", serif !important;
   letter-spacing: 1px;
-  text-shadow: 0 0 8px rgba(100,190,220,.18);
-}
-
-.top,
-th,
-.bottom,
-.left {
-  color: #48A9CC !important;
+  text-shadow: 0 0 10px rgba(100,220,255,.28);
 }
 
 .credit3 {
@@ -84,7 +76,7 @@ th,
 }
 
 .credit3 a {
-  color: #4B9BB7 !important;
+  color: #286985 !important;
 }
 
 @media (max-width: 700px) {
