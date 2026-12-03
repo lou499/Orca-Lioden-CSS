@@ -1,4 +1,3 @@
-
 /* ORCA — DARK OCEAN
    Custom Lioden CSS
 */
@@ -21,7 +20,7 @@ body:before {
 }
 
 a {
-  color: #28749A !important;
+  color: #73d9ff !important;
 }
 
 a:hover {
@@ -64,7 +63,7 @@ div.container.main,
 }
 
 h1, h2, h3, h4 {
-  color: #347F9F !important;
+  color: #9eeaff !important;
   font-family: "Times New Roman", serif !important;
   letter-spacing: 1px;
   text-shadow: 0 0 10px rgba(100,220,255,.28);
@@ -76,7 +75,7 @@ h1, h2, h3, h4 {
 }
 
 .credit3 a {
-  color: #286985 !important;
+  color: #8ccfe5 !important;
 }
 
 @media (max-width: 700px) {
@@ -106,14 +105,4 @@ h1, h2, h3, h4 {
   background: rgba(5,23,35,.90) !important;
   color: #d9f4ff !important;
   border-color: #28566a !important;
-}
-
-
-/* ORCA — DARKER BLUE TABLE LABEL TEXT ONLY */
-
-.top,
-th,
-.bottom,
-.left {
-  color: #347F9F !important;
 }
