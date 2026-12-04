@@ -167,14 +167,14 @@ td.right_odd a {
 .mound-grid a {
   color: #9eeaff !important;
 } 
-/* ORCA — HUNTING & PATROL NOTIFICATIONS */
+/* ORCA — NOTIFICATION BOXES */
 
-.alert-success {
+.alert {
   background: rgba(5,25,38,.96) !important;
   color: #5bb9df !important;
   border: 1px solid #28627a !important;
 }
 
-.alert-success a {
+.alert a {
   color: #5bb9df !important;
 }
