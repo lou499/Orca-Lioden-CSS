@@ -5,7 +5,7 @@
 
 body {
   background: url("https://i.ibb.co/1fzDBNsF/file-00000000abfc8210ab151fac921113e7.png") center center fixed !important;
-  color: #5baccb !important;
+  color: #191971 !important;
   font-family: "Times New Roman", serif !important;
 }
 
@@ -21,7 +21,7 @@ body:before {
 }
 
 a {
-  color: #5baccb !important;
+  color: #191971 !important;
 }
 
 a:hover {
@@ -53,18 +53,18 @@ div.container.main,
     0 0 0 1px rgba(100,210,240,.05),
     0 8px 28px rgba(0,0,0,.55),
     inset 0 0 24px rgba(40,150,190,.05) !important;
-  color: #5baccb !important;
+  color: #191971 !important;
 }
 
 .scrollBox {
   background: rgba(7,18,27,.78) !important;
   border-color: #28566a !important;
   border-radius: 12px !important;
-  color: #5baccb !important;
+  color: #191971 !important;
 }
 
 h1, h2, h3, h4 {
-  color: #5baccb !important;
+  color: #191971 !important;
   font-family: "Times New Roman", serif !important;
   letter-spacing: 1px;
   text-shadow: 0 0 10px rgba(100,220,255,.28);
@@ -76,7 +76,7 @@ h1, h2, h3, h4 {
 }
 
 .credit3 a {
-  color: #5baccb !important;
+  color: #191971 !important;
 }
 
 @media (max-width: 700px) {
@@ -99,12 +99,12 @@ h1, h2, h3, h4 {
 
 .navbar li a,
 .navbar-default .navbar-nav > li > a {
-  color: #5baccb !important;
+  color: #191971 !important;
 }
 
 .breadcrumb {
   background: rgba(5,23,35,.90) !important;
-  color: #5baccb !important;
+  color: #191971 !important;
   border-color: #28566a !important;
 }
 
@@ -115,14 +115,14 @@ h1, h2, h3, h4 {
 .inner-table .left,
 .table .left {
   background: rgba(5,25,38,.96) !important;
-  color: #5baccb !important;
+  color: #191971 !important;
   border-color: #28627a !important;
 }
 
 /* Numbers and information beside the labels */
 .inner-table .right {
   background: rgba(10,18,27,.96) !important;
-  color: #5baccb !important;
+  color: #191971 !important;
   border-color: #28627a !important;
 }
 
@@ -130,26 +130,26 @@ h1, h2, h3, h4 {
 td.top,
 th {
   background: rgba(5,25,38,.96) !important;
-  color: #5baccb !important;
+  color: #191971 !important;
   border-color: #28627a !important;
 }
 
 /* Mutation information bar */
 td.bottom {
   background: rgba(5,25,38,.96) !important;
-  color: #5baccb !important;
+  color: #191971 !important;
   border-color: #28627a !important;
 }
 
 /* Block Member row */
 td.right_odd {
   background: rgba(5,25,38,.96) !important;
-  color: #5baccb !important;
+  color: #191971 !important;
   border-color: #28627a !important;
 }
 
 td.right_odd a {
-  color: #5baccb !important;
+  color: #191971 !important;
 }
 
 
@@ -159,14 +159,14 @@ td.right_odd a {
 .cave-grid,
 .mound-grid {
   background: rgba(5,25,38,.96) !important;
-  color: #5baccb !important;
+  color: #191971 !important;
   border: 1px solid #28627a !important;
   border-radius: 8px !important;
 }
 
 .cave-grid a,
 .mound-grid a {
-  color: #5baccb !important;
+  color: #191971 !important;
 }
 
 
@@ -175,9 +175,9 @@ td.right_odd a {
 .alert {
   background: rgba(5,25,38,.78) !important;
   border: 1px solid #28627a !important;
-  color: #5baccb !important;
+  color: #191971 !important;
 }
 
 .alert a {
-  color: #5baccb !important;
+  color: #191971 !important;
 }
