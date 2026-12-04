@@ -167,14 +167,21 @@ td.right_odd a {
 .mound-grid a {
   color: #9eeaff !important;
 } 
-/* ORCA — NOTIFICATION BOXES */
+/* ORCA — FINAL OCEAN COLOURS */
 
+/* Darker blue text throughout the den */
+body * {
+  color: #5baccb !important;
+}
+
+/* Keep notification boxes dark and translucent */
 .alert {
-  background: rgba(5,25,38,.96) !important;
-  color: #5bb9df !important;
+  background: rgba(5,25,38,.78) !important;
   border: 1px solid #28627a !important;
+  color: #5baccb !important;
 }
 
+/* Notification links */
 .alert a {
-  color: #5bb9df !important;
-}
+  color: #5baccb !important;
+} 
