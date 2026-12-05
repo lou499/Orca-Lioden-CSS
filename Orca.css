@@ -5,7 +5,7 @@
 
 body {
   background: url("https://i.ibb.co/1fzDBNsF/file-00000000abfc8210ab151fac921113e7.png") center center fixed !important;
-  color: #191971 !important;
+  color: #6baacb !important;
   font-family: "Times New Roman", serif !important;
 }
 
@@ -21,7 +21,7 @@ body:before {
 }
 
 a {
-  color: #191971 !important;
+  color: #6baacb !important;
 }
 
 a:hover {
@@ -53,18 +53,18 @@ div.container.main,
     0 0 0 1px rgba(100,210,240,.05),
     0 8px 28px rgba(0,0,0,.55),
     inset 0 0 24px rgba(40,150,190,.05) !important;
-  color: #191971 !important;
+  color: #6baacb !important;
 }
 
 .scrollBox {
   background: rgba(7,18,27,.78) !important;
   border-color: #28566a !important;
   border-radius: 12px !important;
-  color: #191971 !important;
+  color: #6baacb !important;
 }
 
 h1, h2, h3, h4 {
-  color: #191971 !important;
+  color: #6baacb !important;
   font-family: "Times New Roman", serif !important;
   letter-spacing: 1px;
   text-shadow: 0 0 10px rgba(100,220,255,.28);
@@ -76,7 +76,7 @@ h1, h2, h3, h4 {
 }
 
 .credit3 a {
-  color: #191971 !important;
+  color: #6baacb !important;
 }
 
 @media (max-width: 700px) {
@@ -99,74 +99,68 @@ h1, h2, h3, h4 {
 
 .navbar li a,
 .navbar-default .navbar-nav > li > a {
-  color: #191971 !important;
+  color: #6baacb !important;
 }
 
 .breadcrumb {
   background: rgba(5,23,35,.90) !important;
-  color: #191971 !important;
+  color: #6baacb !important;
   border-color: #28566a !important;
 }
 
 
 /* ORCA — LIODEN PROFILE TABLES */
 
-/* Level, stats, territory, joined and last active labels */
 .inner-table .left,
 .table .left {
   background: rgba(5,25,38,.96) !important;
-  color: #191971 !important;
+  color: #6baacb !important;
   border-color: #28627a !important;
 }
 
-/* Numbers and information beside the labels */
 .inner-table .right {
   background: rgba(10,18,27,.96) !important;
-  color: #191971 !important;
+  color: #6baacb !important;
   border-color: #28627a !important;
 }
 
-/* Main profile section heading bars */
 td.top,
 th {
   background: rgba(5,25,38,.96) !important;
-  color: #191971 !important;
+  color: #6baacb !important;
   border-color: #28627a !important;
 }
 
-/* Mutation information bar */
 td.bottom {
   background: rgba(5,25,38,.96) !important;
-  color: #191971 !important;
+  color: #6baacb !important;
   border-color: #28627a !important;
 }
 
-/* Block Member row */
 td.right_odd {
   background: rgba(5,25,38,.96) !important;
-  color: #191971 !important;
+  color: #6baacb !important;
   border-color: #28627a !important;
 }
 
 td.right_odd a {
-  color: #191971 !important;
+  color: #6baacb !important;
 }
 
 
 /* ORCA — DEN GRID CARDS */
 
-/* Unsorted, Nesting, Pride Overview and cave cards */
 .cave-grid,
 .mound-grid {
   background: rgba(5,25,38,.96) !important;
-  color: #191971 !important;
+  color: #6baacb !important;
   border: 1px solid #28627a !important;
   border-radius: 8px !important;
 }
 
 .cave-grid a,
 .mound-grid a {
-  color: #191971 !important;
+  color: #6baacb !important;
 }
 
 
@@ -175,9 +169,60 @@ td.right_odd a {
 .alert {
   background: rgba(5,25,38,.78) !important;
   border: 1px solid #28627a !important;
-  color: #191971 !important;
+  color: #6baacb !important;
 }
 
 .alert a {
-  color: #191971 !important;
+  color: #6baacb !important;
+}
+
+
+/* ORCA — WHITE CHAT PANEL */
+
+/* Overall chat panel and message area */
+#fraChatContainer,
+#chatbox,
+#chatMessageContainer {
+  background: #ffffff !important;
+  color: #6baacb !important;
+}
+
+/* Individual chat messages */
+.s-chat-message:nth-child(odd),
+.s-chat-message:nth-child(even),
+.s-chat-message__pinned {
+  background: #ffffff !important;
+  color: #6baacb !important;
+  border: none !important;
+}
+
+/* Chat header areas */
+.chat_light,
+.chat_dark {
+  background: #ffffff !important;
+  color: #6baacb !important;
+}
+
+/* Channel selector */
+button#label_currentChannel {
+  background: #ffffff !important;
+  color: #6baacb !important;
+}
+
+/* Channel dropdown */
+#fraChatChannelMenu,
+#fraChatChannelMenu .channelSwitcher {
+  background: #ffffff !important;
+  color: #6baacb !important;
+}
+
+/* Chat message input */
+#txtChatInput {
+  background: #ffffff !important;
+  color: #6baacb !important;
+}
+
+/* Message timestamps */
+.s-chat-message_timestamp {
+  color: #6baacb !important;
 }
